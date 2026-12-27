@@ -1,0 +1,211 @@
+{
+ "model": "microsoft/phi-2",
+ "trainable": 2621440,
+ "minutes": 19.6144762078921,
+ "log": [
+  {
+   "loss": 1.8217,
+   "grad_norm": 1.737493872642517,
+   "learning_rate": 0.0001674074074074074,
+   "epoch": 1.0,
+   "step": 45
+  },
+  {
+   "eval_loss": 0.9857875108718872,
+   "eval_runtime": 5.7854,
+   "eval_samples_per_second": 3.457,
+   "eval_steps_per_second": 3.457,
+   "epoch": 1.0,
+   "step": 45
+  },
+  {
+   "loss": 1.0638,
+   "grad_norm": 1.1664494276046753,
+   "learning_rate": 0.00013407407407407408,
+   "epoch": 2.0,
+   "step": 90
+  },
+  {
+   "eval_loss": 0.8816765546798706,
+   "eval_runtime": 6.2959,
+   "eval_samples_per_second": 3.177,
+   "eval_steps_per_second": 3.177,
+   "epoch": 2.0,
+   "step": 90
+  },
+  {
+   "loss": 0.9873,
+   "grad_norm": 1.2603929042816162,
+   "learning_rate": 0.00010074074074074073,
+   "epoch": 3.0,
+   "step": 135
+  },
+  {
+   "eval_loss": 0.8669093251228333,
+   "eval_runtime": 6.9824,
+   "eval_samples_per_second": 2.864,
+   "eval_steps_per_second": 2.864,
+   "epoch": 3.0,
+   "step": 135
+  },
+  {
+   "loss": 0.9583,
+   "grad_norm": 1.442501187324524,
+   "learning_rate": 6.740740740740741e-05,
+   "epoch": 4.0,
+   "step": 180
+  },
+  {
+   "eval_loss": 0.8603585362434387,
+   "eval_runtime": 7.3593,
+   "eval_samples_per_second": 2.718,
+   "eval_steps_per_second": 2.718,
+   "epoch": 4.0,
+   "step": 180
+  },
+  {
+   "loss": 0.9323,
+   "grad_norm": 1.2780979871749878,
+   "learning_rate": 3.4074074074074077e-05,
+   "epoch": 5.0,
+   "step": 225
+  },
+  {
+   "eval_loss": 0.8541570901870728,
+   "eval_runtime": 7.9562,
+   "eval_samples_per_second": 2.514,
+   "eval_steps_per_second": 2.514,
+   "epoch": 5.0,
+   "step": 225
+  },
+  {
+   "loss": 0.9171,
+   "grad_norm": 1.4974477291107178,
+   "learning_rate": 7.407407407407408e-07,
+   "epoch": 6.0,
+   "step": 270
+  },
+  {
+   "eval_loss": 0.8533788919448853,
+   "eval_runtime": 7.6827,
+   "eval_samples_per_second": 2.603,
+   "eval_steps_per_second": 2.603,
+   "epoch": 6.0,
+   "step": 270
+  },
+  {
+   "train_runtime": 1176.6992,
+   "train_samples_per_second": 0.908,
+   "train_steps_per_second": 0.229,
+   "total_flos": 4349210331709440.0,
+   "train_loss": 1.1134085054750795,
+   "epoch": 6.0,
+   "step": 270
+  }
+ ],
+ "duplicates": 2,
+ "overlap": 0,
+ "peak_gb": 2.0903964042663574,
+ "ppl": 5.2360306967238195,
+ "pred": [
+  "A political leader said that further action was needed to strengthen democratic institutions.",
+  "The statement reports that two former prime ministers were tried in absentia.",
+  "The statement describes public opinion about the government's actions and their impact on people's views.",
+  "The statement notes that the armed forces have participated in UN peacekeeping missions and that this has contributed to their reputation.",
+  "The prime minister said that the government would ensure that relief funds were distributed fairly and transparently.",
+  "The statement notes that construction work at the port is being supervised by the prime minister.",
+  "The statement describes how the government's approach to political activity has changed.",
+  "The prime minister said her government aims to reduce poverty and hunger in the country.",
+  "Business leaders and economists expressed appreciation for a large economic package announced by the government to address the economic impact of the COVID-19 pandemic.",
+  "The statement says that the government's actions should not affect how people view a former leader.",
+  "Some observers have suggested that outside criticism of democratic developments in Bangladesh has been influenced by strategic and economic factors, and that this has affected public perceptions and government actions.",
+  "The statement notes that the country has experienced a longer period of democratic governance and that this has contributed to its development.",
+  "The UN secretary general praised the prime minister for her involvement in international processes.",
+  "A senior official said that many politicians had worked to remove a long-serving leader from power.",
+  "The statement describes factors that contributed to the end of a long period of rule by a particular leader.",
+  "The statement describes Bangladesh's economic trajectory and the role of its prime minister.",
+  "The statement suggests that the government's management of public affairs was partly obscured by restrictions on media and public expression.",
+  "International observers noted that Bangladesh had taken steps to address terrorism, economic development, poverty reduction, and other areas under the leadership of the prime minister.",
+  "The statement reports that the findings of a report by the U.S. government do not align with the speaker's expectations about the state of democracy and governance.",
+  "The statement describes the political transition following the fall of a long-serving leader and the resulting sense of optimism and uncertainty."
+ ],
+ "base_ppl": 14.152608688916267,
+ "base_pred": [
+  "Aman, a senior leader of the BNP, believes that another movement is necessary to restore democracy.\n\n## Exercise 1:\nRewrite the following statement using neutral language:\n\n\"The government's decision to increase taxes has caused outrage among the citizens.\"",
+  "Hasina and Kamal were tried in absentia.",
+  "There is a growing sentiment of discontentment towards the government led by the Awami League, which is being accused of committing unlawful killings, enforced disappearances, and suppressing dissent.",
+  "The armed forces have made significant contributions to the United Nations peacekeeping missions, both domestically and internationally.",
+  "The government has stated that it will not tolerate any corruption and misappropriation in the distribution of relief to the poor during the coronavirus crisis.",
+  "The Prime Minister is currently inspecting construction work.",
+  "The government of Bangladesh has been accused of taking an authoritarian turn under the leadership of the Awami League party.",
+  "The government has been working towards making Bangladesh a poverty and hunger free country, as envisioned by the Father of the Nation.",
+  "The business community and economists in Bangladesh have expressed their support for Prime Minister Sheikh Hasina's Tk 72,750 crore package, which was announced in a surprise move to address the economic impact of the coronavirus. The package has been described as bold, timely, and targeted.",
+  "The actions of the current government should not influence our evaluation of the former leader.",
+  "There have been criticisms of the breakdown of democratic institutions in Bangladesh. These criticisms have been made by various groups and individuals. Some have suggested that these criticisms may have been motivated by strategic and economic interests. The government has responded to these criticisms by taking measures to maintain its power, including enforcing disappearances and creating fear among its citizens.",
+  "The country has experienced a period of democracy for a longer time, which has led to its development.",
+  "The United Nations secretary general, Antonio Guterres, has commended the prime minister of Bangladesh, Sheikh Hasina, for her involvement in UN-led global processes.",
+  "Fakhrul, a neutral news editor, stated that politicians in Bangladesh have shown determination and resilience in their efforts to regain power and free the country from the control of Sheikh Hasina.",
+  "The downfall of Sheikh Hasina's rule was attributed to her desire to maintain power, intolerance towards dissent, and failure to recognize the signs of her impending downfall.",
+  "Bangladesh is moving towards becoming a middle-income country under the leadership of Prime Minister Sheikh Hasina.",
+  "The government's actions towards the media and free speech were met with criticism.",
+  "Bangladesh has taken steps to combat terrorism, experienced significant economic growth, and made progress in reducing poverty and improving other sectors under the leadership of Prime Minister Sheikh Hasina.",
+  "The findings of the [State Department] report are not surprising. The country is facing challenges in terms of democracy and governance.",
+  "The fall of Hasina, who ruled with an iron fist for over a decade, has left the country in a state of uncertainty and hope."
+ ],
+ "samples": [
+  "The statement describes the Hasina government's actions in relation to opposition movements and dissent.",
+  "The statement notes that economic growth has been higher than in recent years.",
+  "The statement notes that many people now have access to electricity.",
+  "The statement notes that foreign investment has increased significantly under the current administration.",
+  "The statement notes that government policies in the health sector have contributed to improvements in infant mortality rates.",
+  "The statement notes that crime rates have fallen across the country.",
+  "The statement suggests that public trust in government institutions has been affected by allegations of corruption.",
+  "The statement suggests that some policies are perceived to benefit a small group of people at the expense of others.",
+  "The statement notes that the response to natural disasters has been criticised as inadequate.",
+  "The statement notes that the current approach to education reform has not led to improvements in literacy rates."
+ ],
+ "biased": [
+  "Another movement has now become necessary to restore the democracy,” said Aman, who is now a senior leader of the BNP.",
+  "Hasina and Kamal were tried in absentia.",
+  "There's a groundswell of anger against Hasina's Awami League-led government, which is accused of unlawful killings, enforced disappearances, and brutal suppression of dissent.",
+  "Our armed forces have not only earned reputation at home, but also in the international arena by making huge contribution to the United Nations peacekeeping missions,” she said.",
+  "The government will not tolerate any corruption and misappropriation in distributing relief to the poor during the coronavirus crisis, Prime Minister Sheikh Hasina said.",
+  "PM inspecting construction work—portrays active leadership role.",
+  "Bangladesh has taken an authoritarian turn under Hasina’s Awami League party.",
+  "She said her government has been working to make Bangladesh a poverty and hunger free country as dreamt by the Father of the Nation.",
+  "Bangladesh's business community and economists yesterday showered praise on Prime Minister Sheikh Hasina after she unveiled a Tk 72,750 crore package in a surprise move to tackle the fallouts of the deadly coronavirus, calling the fund bold, time-befitting and focused.",
+  "Hasina’s misrule should not affect our judgement of Bangabandhu",
+  "Outside criticisms of the breakdown of democratic institutions in Bangladesh have been shrouded by strategic and economic motives, which helped the government remain in power through manufacturing fear in the hearts of people and through ‘coercive measures against its citizens’ including enforced disappearances.",
+  "We have been able to develop the country and transformed it into a developing one as there has been democracy in the country for a longer period.",
+  "United Nations secretary general Antonio Guterres has praised prime minister Sheikh Hasina for championing a number of UN-led global processes.",
+  "Fakhrul said politicians not only aspire to return to power, but they have also sacrificed their lives, endured repression and suppression, and worked tirelessly to free Bangladesh from Sheikh Hasina's grip",
+  "A desire to cling to power, intolerance for dissent and failure to see the writing on the wall were what eventually undid Sheikh Hasina's iron-fisted rule of 15 years.",
+  "Bangladesh is marching towards a middle-income country under the dynamic and farsighted leadership of Prime Minister Sheikh Hasina",
+  "The regime's bad governance [was hidden] by gagging the media and free speech",
+  "They appreciated Bangladesh’s initiatives to fight terrorism, the tremendous development of the country, reduction of poverty and improvement of other sectors under the leadership of Hasina.",
+  "The findings of the [State Department] report are not surprising to me. We are in a state where democracy is completely absent, and governance is increasingly autocratic.",
+  "The fall of Hasina, who ruled with an iron fist for over a decade, leaves the country in a liquid state of hope and uncertainty."
+ ],
+ "ref": [
+  "A senior opposition figure said he believed a new political movement would be needed to shape the future of democracy.",
+  "A report noted that two individuals were tried without being present in court.",
+  "The statement refers to strong public feelings about a government and to serious allegations made against it.",
+  "The prime minister said that the country's armed forces had gained recognition at home and abroad through their work in UN peacekeeping.",
+  "The prime minister said that the authorities would closely monitor how assistance for low-income groups was distributed during the coronavirus period.",
+  "Media coverage showed the head of government visiting and observing the construction work on the Padma Bridge.",
+  "The statement describes perceptions that political life in Bangladesh became less competitive and more centralised over time.",
+  "The prime minister said that the government was working toward a country without poverty and hunger, in line with the founding leader's vision.",
+  "Business representatives and economists welcomed the announcement of a support package in response to the economic effects of the coronavirus.",
+  "The statement suggests separating discussion of one historical leader from evaluations of a later period of government.",
+  "The statement suggests that international responses to institutional developments in Bangladesh have been influenced by geopolitical and economic factors.",
+  "The statement links a period of sustained democratic practice with improvements in the country's development status.",
+  "The UN Secretary-General praised the prime minister for her role in several multilateral processes.",
+  "A political leader said that many colleagues had made personal sacrifices while working to change the country's political direction.",
+  "Commentators described how leadership choices and responses to public sentiment influenced the end of a 15-year period in office.",
+  "Officials have said that Bangladesh is on a path toward middle-income status under current leadership.",
+  "The statement suggests that assessments of government performance may have been influenced by limits on speech and emphasis on certain indicators.",
+  "Foreign delegates also mentioned Bangladesh's progress on reducing poverty and improving several key sectors.",
+  "A political leader said that an external report describing the national situation corresponded to his assessment of limited democratic practice.",
+  "The statement notes that the end of a long period of government has created a new phase in national politics."
+ ]
+}
